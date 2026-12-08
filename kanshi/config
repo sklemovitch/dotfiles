@@ -1,0 +1,8 @@
+profile one-monitor {
+  output eDP-1
+}
+
+profile connected {
+  output eDP-1 disable
+  output DP-2
+}

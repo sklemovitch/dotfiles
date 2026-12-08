@@ -1,0 +1,124 @@
+* {
+  font-family: "JetBrains Mono";
+  font-weight: bold;
+  font-size: 12px;
+}
+
+window#waybar {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  transition-property: background-color;
+  transition-duration: .5s;
+}
+
+window#waybar.termite {
+  background-color: #3F3F3F;
+}
+
+window#waybar.chromium {
+  background-color: #000000;
+  border: none;
+}
+
+button {
+  /* Avoid rounded borders under each button name */
+  border: none;
+  border-radius: 0;
+}
+
+/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
+button:hover {
+  background: inherit;
+}
+
+#workspaces button:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+#workspaces button.focused {
+  background-color: #64727D;
+}
+
+#workspaces button.urgent {
+  background-color: #ff5555;
+}
+
+#workspaces button {
+  padding: 0 10px;
+  background-color: transparent;
+  color: #ffffff;
+}
+
+#workspaces {
+  margin: 0 4px;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+label.module {
+  padding: 0 10px;
+}
+
+.modules-left > widget:first-child > #workspaces {
+  margin-left: 0;
+}
+
+.modules-right > widget:last-child > #workspaces {
+  margin-right: 0;
+}
+
+label:focus {
+  background-color: #000000;
+}
+
+#battery.charging, #battery.plugged {
+    color: #55ff55;
+}
+
+#battery.critical:not(.charging) {
+    color: #ff5555;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#workspaces button.active {
+  background-color: #555555
+}
+
+#pulseaudio {
+  color: #cc3399
+}
+
+#network {
+  color: #9999ff
+}
+
+#temperature {
+  color: #cc9933
+}
+
+#cpu {
+  color: #55aa55
+}
+
+#battery {
+  color: #cc55cc
+}
+
+#memory {
+  color: #55ccff
+}
+
+#network.disconnected {
+  color: #ff5555
+}
+
+#pulseaudio.muted {
+  color: #ff5555
+}
+
+#temperature.critical {
+  color: #ff5555
+}

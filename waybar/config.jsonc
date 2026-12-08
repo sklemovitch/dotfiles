@@ -1,0 +1,123 @@
+[
+  {
+    "battery": {
+      "format": "{capacity}% {icon}",
+      "format-icons": {
+        "charging": [
+          "󰢟",
+          "󱊤",
+          "󱊥",
+          "󱊦"
+        ],
+        "default": [
+          "󱃍",
+          "󱊡",
+          "󱊢",
+          "󱊣"
+        ]
+      },
+      "states": {
+        "critical": 15,
+        "good": 95,
+        "warning": 30
+      }
+    },
+    "clock": {
+      "format": "{:%a %Y-%m-%d, %r}",
+      "interval": 1,
+      "tooltip": false
+    },
+    "cpu": {
+      "format": "{usage}% {icon}",
+      "format-icons": [
+        ""
+      ],
+      "interval": 1,
+      "tooltip": false
+    },
+    "custom/notification": {
+      "escape": true,
+      "exec": "swaync-client -swb",
+      "exec-if": "which swaync-client",
+      "format": "<span size='16pt'>{icon}</span>",
+      "format-icons": {
+        "dnd-inhibited-none": "󰪑",
+        "dnd-inhibited-notification": "󰂛",
+        "dnd-none": "󰪓",
+        "dnd-notification": "󰂠",
+        "inhibited-none": "󰪑",
+        "inhibited-notification": "󰂛",
+        "none": "󰍜",
+        "notification": "󱅫"
+      },
+      "on-click": "swaync-client -t -sw",
+      "on-click-right": "swaync-client -d -sw",
+      "return-type": "json",
+      "tooltip": true
+    },
+    "height": 35,
+    "hyprland/workspaces": {
+      "format": "{icon}"
+    },
+    "layer": "top",
+    "memory": {
+      "format": "{percentage}% ",
+      "interval": 1
+    },
+    "modules-left": [
+      "custom/notification",
+      "clock",
+      "hyprland/workspaces"
+    ],
+    "modules-right": [
+      "network#usage",
+      "network#info",
+      "pulseaudio",
+      "cpu",
+      "memory",
+      "temperature",
+      "battery"
+    ],
+    "network#info": {
+      "format-alt": "{ifname}: {ipaddr}/{cidr}",
+      "format-disconnected": "Disconnected ",
+      "format-ethernet": "{ipaddr}/{cidr} ",
+      "format-wifi": "{signalStrength}% ",
+      "tooltip": false
+    },
+    "network#usage": {
+      "format": "{bandwidthUpBytes} {bandwidthDownBytes}",
+      "interval": 1,
+      "tooltip": false
+    },
+    "position": "top",
+    "pulseaudio": {
+      "format": "{volume}% {icon}",
+      "format-icons": {
+        "default": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "format-muted": "󰖁",
+      "format-source": "{volume}% ",
+      "format-source-muted": "{volume}% 󰍭",
+      "on-click": "wpctl set-mute @DEFAULT_SINK@ toggle",
+      "scroll-step": 5,
+      "tooltip": false
+    },
+    "spacing": 0,
+    "temperature": {
+      "critical-threshold": 80,
+      "format": "{temperatureC}C {icon}",
+      "format-icons": [
+        "",
+        "",
+        ""
+      ],
+      "hwmon-path": "/sys/class/hwmon/hwmon3/temp1_input",
+      "tooltip": false
+    }
+  }
+]

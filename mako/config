@@ -1,0 +1,25 @@
+font=Jetbrains Mono Light 16px
+
+on-button-middle=dismiss
+
+background-color=#000000A0
+text-color=#FFFFFF
+
+border-size=2
+border-color=#FFFFFF
+border-radius=10
+
+height=150
+width=400
+
+default-timeout=5000
+ignore-timeout=1
+actions=1
+
+group-by=app-name
+
+format=<b>%a - %i</b>\n<b>%s</b>\n\n%b
+
+[grouped=true]
+
+format=<b>(%g) %a - %i</b>\n<b>%s</b>\n\n%b
