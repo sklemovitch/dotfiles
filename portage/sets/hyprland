@@ -1,0 +1,11 @@
+@desktop
+gui-apps/hypridle
+gui-apps/hyprlock
+gui-apps/hyprpaper
+gui-apps/hyprshot
+gui-libs/xdg-desktop-portal-hyprland
+gui-wm/hyprland
+gui-apps/mako
+gui-apps/waybar
+gui-apps/wofi
+gui-apps/wl-clipboard

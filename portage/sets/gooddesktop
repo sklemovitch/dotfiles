@@ -1,0 +1,8 @@
+games-util/steam-launcher
+games-action/prismlauncher
+games-util/lutris
+dev-java/openjdk-bin:8
+dev-java/openjdk-bin:17
+dev-java/openjdk-bin:21
+media-libs/libpng-compat:1.2
+sys-apps/flatpak

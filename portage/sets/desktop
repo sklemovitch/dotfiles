@@ -1,0 +1,16 @@
+x11-base/xwayland
+x11-libs/libnotify
+x11-misc/xdg-utils
+media-libs/libpulse
+media-libs/mesa
+media-libs/vulkan-loader
+media-plugins/gst-plugins-libav
+media-video/pipewire
+media-sound/qpwgraph
+media-sound/alsa-utils
+sys-firmware/sof-firmware
+media-fonts/symbols-nerd-font
+media-fonts/noto-cjk
+media-fonts/dejavu
+sys-apps/xdg-desktop-portal-gtk
+dev-libs/light

@@ -1,0 +1,6 @@
+app-pda/ifuse
+app-pda/usbmuxd
+net-wireless/bluez
+sys-apps/usbutils
+sys-fs/ntfs3g
+x11-apps/igt-gpu-tools

@@ -1,0 +1,3 @@
+=x11-terms/ghostty-1.2.3 ~amd64
+gui-libs/gtk4-layer-shell ~amd64
+x11-terms/ghostty-terminfo ~amd64

@@ -1,0 +1,11 @@
+app-editors/neovim
+app-editors/vim
+sys-apps/ripgrep
+app-misc/fastfetch
+app-text/tree
+sys-process/btop
+net-misc/yt-dlp
+media-video/ffmpeg
+app-arch/unrar
+mail-client/aerc
+mail-mta/proton-mail-bridge
